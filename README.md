@@ -1,0 +1,46 @@
+# rsg-chat
+
+> **For FiveM for GTA V Enhanced only.** Not tested on a live server.
+
+Replaces the native chat with one made for roleplay: local talking, actions, OOC, job channels, private messages, reports and moderation. Resources made for the native chat keep working without changes.
+
+## For players
+Press **T** to write, **Enter** to send, **Esc** to close. **Tab** switches the channel, or finishes a command that starts with `/`. **Up** and **Down** bring back what you sent before.
+
+| Command | What it does |
+|---|---|
+| plain text, `/say` | Talk to people within 20 m |
+| `/w`, `/s` | Whisper (3 m), shout (45 m) |
+| `/me`, `/do` | What your character does, or what the situation is. Also shown above your head |
+| `/try` | Try something: chance decides whether it works |
+| `/looc` or `/b`, `/ooc` | Out of character: people nearby, everybody |
+| `/j`, `/dep` | Everybody working your job; police and ambulance together |
+| `/ad` | Advert to everybody, $100 before tax |
+| `/pm [id] [text]`, `/r [text]` | Private message, and answer the last one |
+| `/ignore [id]` | Hide the OOC, adverts and private messages of a player |
+| `/report [text]` | Ask staff for help |
+| `/clear`, `/chattoggle` | Empty your chat; show it when active, always, or only while typing |
+
+- Click a name for a private message, a mention, ignore or copy. `@id` or `@firstname` in a message marks it for that player.
+- The cog changes place, size, text size, background, fading, times, sound and which channels you see.
+- Dots above a head mean that player is typing.
+
+## For staff
+`/staff` or `/a` (staff chat), `/chatmute [id] [minutes] [reason]` (0 minutes is permanent), `/chatunmute [id]`, `/clearchat`. Permission: `rsg.admin` or `rsg.mod`. Mutes are saved, so leaving the server does not end them. Muted players can still use `/report`.
+
+## Install
+1. Requires oxmysql and rsg-core (2.17.2 adds the Discord channel).
+2. In server.cfg, **replace `ensure chat` with `ensure rsg-chat`** and put it after rsg-core. If the native chat is still started, rsg-chat stops it and says so in the console.
+3. The table is created on the first start. To do it yourself, import `sql/rsg-chat.sql` and set `Config.AutoDatabase = false`.
+
+Settings: `shared/config.lua`. Language: `setr rsg_locale "en"` (en, de, el, es, fr, ja, nl, pl, pt-br, ro).
+
+See DOCS.md for details.
+
+## Discord log
+Uses the shared webhook system of rsg-core, channel `chat`. Set `set rsg_webhook_chat "https://discord.com/api/webhooks/..."` (or the default `set rsg_webhook`) in server.cfg. Nothing is sent until a webhook is set.
+Logged: reports (`Config.LogReport`), mutes (`Config.LogMute`), clearing the chat (`Config.LogClear`), adverts (`Config.LogAd`) and, off by default, OOC (`Config.LogOoc`). Private messages, job chat and staff chat are never logged.
+
+## Support
+- https://buymeacoffee.com/rexshack
+- https://rexshack.tebex.store
