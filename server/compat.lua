@@ -136,13 +136,21 @@ end)
 
 ---------------------------------------------------------------- the native chat must not run as well
 -- This resource provides 'chat', so asking for the state of 'chat' says nothing. The native chat is found by the commands it registers.
--- The server does not let a script stop it, so all this can do is say what to change.
-local function warnNative()
-    for _, c in ipairs(GetRegisteredCommands()) do
-        if c.resource == 'chat' then
-            return print('^3[rsg-chat] The native chat is running as well, so both chats open. In server.cfg remove "ensure chat" if it is there, '
-                .. 'use "set resources_useSystemChat false", and restart the whole server.^0')
-        end
-    end
+-- StopResource is refused for the native chat; the console command works when server.cfg gives this resource the right to use it.
+local function nativeRuns()
+    for _, c in ipairs(GetRegisteredCommands()) do if c.resource == 'chat' then return true end end
+    return false
 end
-CreateThread(function() Wait(10000) warnNative() end)
+local function stopNative()
+    if not nativeRuns() then return end
+    local from, setting = GetResourcePath('chat'), GetConvar('resources_useSystemChat', 'not set') -- while it runs, 'chat' is the native one
+    if IsPrincipalAceAllowed('resource.' .. GetCurrentResourceName(), 'command.stop') then
+        ExecuteCommand('stop chat')
+        Wait(1000)
+        if not nativeRuns() then return print('[rsg-chat] The native chat was running and has been stopped.') end
+    end
+    print(('^3[rsg-chat] The native chat is running as well, so both chats open.^0\n  It runs from: %s\n  resources_useSystemChat: %s\n'
+        .. '  To let rsg-chat stop it, add this line to server.cfg above "ensure rsg-chat" and restart the server:\n'
+        .. '  add_ace resource.%s command.stop allow'):format(from, setting, GetCurrentResourceName()))
+end
+CreateThread(function() Wait(10000) stopNative() end)

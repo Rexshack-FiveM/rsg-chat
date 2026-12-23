@@ -72,7 +72,7 @@ exports['rsg-chat']:IsMuted(src)
 Server event after a channel message was sent: `rsg-chat:server:message (src, channel, text)`.
 
 ## The native chat
-The server has a chat of its own. `set resources_useSystemChat false` in server.cfg keeps it out of the list of resources. Scripts are not allowed to stop it, so rsg-chat only warns in the console when it runs. 1.0.0 said that it had been stopped, which was wrong.
+The server has a chat of its own. `set resources_useSystemChat false` in server.cfg keeps it out of the list of resources. If something still starts it, rsg-chat stops it 10 seconds after its own start, but only when server.cfg has `add_ace resource.rsg-chat command.stop allow` (this lets rsg-chat use the console command `stop`). Without that line it writes to the console where the native chat runs from and what the setting is.
 
 ## Database
 `rsg_chat_mutes`: muted licenses with reason, staff name and end time. Messages are not stored.

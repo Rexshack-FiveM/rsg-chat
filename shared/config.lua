@@ -41,7 +41,7 @@ Config.NoJobChat = { 'unemployed' }           -- jobs without a job channel
 
 -- Commands without a channel (false removes one)
 Config.Commands = {
-    pm = 'pm', reply = 'r', ignore = 'ignore', report = 'report', clear = 'clear',
+    pm = 'pm', reply = 'r', ignore = 'ignore', report = 'report', clear = 'clearmychat', -- the game has its own 'clear'
     mute = 'chatmute', unmute = 'chatunmute', clearAll = 'clearchat', -- staff
 }
 Config.ReportCooldown = 60      -- seconds
