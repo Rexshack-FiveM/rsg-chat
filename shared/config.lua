@@ -1,7 +1,6 @@
 Config = {}
 Config.AutoDatabase = true      -- false: import sql/rsg-chat.sql yourself
 Config.StaffAces = { 'rsg.admin', 'rsg.mod' } -- staff chat, reports, mutes
-Config.StopNativeChat = true    -- stop the native chat when it is still started in server.cfg
 
 Config.Key = 'T'                -- default key, players can rebind it
 Config.OpenCommand = 'rsgchat'  -- the command behind the key. A new default key only reaches everybody with a new name here

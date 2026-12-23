@@ -371,4 +371,6 @@ window.addEventListener('keydown', e => {
   if (panel) { shut(); ui.input.focus(); } else post('close');
 });
 window.addEventListener('mousedown', e => { if (panel && !panel.contains(e.target) && !e.target.closest('.entry')) shut(); });
+// The scripts of the resource may start after the page, so ask until there is an answer.
 post('loaded');
+const asking = setInterval(() => { if (ui) clearInterval(asking); else post('loaded'); }, 2000);

@@ -2,7 +2,7 @@ fx_version 'cerulean'
 game 'gta5'
 name 'rsg-chat'
 author 'RexShack'
-version '1.0.0'
+version '1.0.1'
 repository 'https://github.com/Rexshack-FiveM/rsg-chat'
 description 'RSG chat for FiveM for GTA V Enhanced: replaces the native chat, with local and roleplay channels, private messages, reports and moderation'
 shared_scripts { '@rsg-core/shared/locale.lua', 'shared/config.lua', 'shared/suggest.lua' }

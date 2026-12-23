@@ -135,15 +135,14 @@ AddEventHandler('onResourceStop', function(resource)
 end)
 
 ---------------------------------------------------------------- the native chat must not run as well
--- This resource provides 'chat', so its state alone says nothing: only another folder is the native chat.
-local function nativeRuns()
-    local me = GetCurrentResourceName()
-    return GetResourceState('chat') == 'started' and GetResourcePath('chat') ~= GetResourcePath(me)
+-- This resource provides 'chat', so asking for the state of 'chat' says nothing. The native chat is found by the commands it registers.
+-- The server does not let a script stop it, so all this can do is say what to change.
+local function warnNative()
+    for _, c in ipairs(GetRegisteredCommands()) do
+        if c.resource == 'chat' then
+            return print('^3[rsg-chat] The native chat is running as well, so both chats open. In server.cfg remove "ensure chat" if it is there, '
+                .. 'use "set resources_useSystemChat false", and restart the whole server.^0')
+        end
+    end
 end
-local function stopNative()
-    if not nativeRuns() then return end
-    if Config.StopNativeChat then StopResource('chat') end
-    print(('^3[rsg-chat] The native chat was started too%s. Remove "ensure chat" from server.cfg.^0'):format(Config.StopNativeChat and ' and has been stopped' or ''))
-end
-CreateThread(function() Wait(1000) stopNative() end)
-AddEventHandler('onServerResourceStart', function(name) if name == 'chat' then SetTimeout(500, stopNative) end end)
+CreateThread(function() Wait(10000) warnNative() end)

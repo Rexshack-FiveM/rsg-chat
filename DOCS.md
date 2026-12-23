@@ -29,7 +29,7 @@ Length (`MaxLength`), speed and repeats (`Spam`), links (`BlockLinks`), words (`
 `shared/config.lua`:
 | Option | Purpose |
 |---|---|
-| `StaffAces`, `AutoDatabase`, `StopNativeChat` | Staff permissions, table on start, stopping the native chat |
+| `StaffAces`, `AutoDatabase` | Staff permissions, table on start |
 | `Key`, `OpenCommand`, `ToggleCommand`, `ToggleKey` | Keys. Players keep the key they had for a command, so a new default key needs a new command name |
 | `DefaultChannel`, `Channels`, `Department`, `NoJobChat`, `Commands` | Channels and command names |
 | `Spam`, `BlockLinks`, `Words`, `WordAction`, `ReportCooldown` | Checks |
@@ -70,6 +70,9 @@ exports['rsg-chat']:Unmute(src)
 exports['rsg-chat']:IsMuted(src)
 ```
 Server event after a channel message was sent: `rsg-chat:server:message (src, channel, text)`.
+
+## The native chat
+The server has a chat of its own. `set resources_useSystemChat false` in server.cfg keeps it out of the list of resources. Scripts are not allowed to stop it, so rsg-chat only warns in the console when it runs. 1.0.0 said that it had been stopped, which was wrong.
 
 ## Database
 `rsg_chat_mutes`: muted licenses with reason, staff name and end time. Messages are not stored.

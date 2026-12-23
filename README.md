@@ -30,7 +30,7 @@ Press **T** to write, **Enter** to send, **Esc** to close. **Tab** switches the 
 
 ## Install
 1. Requires oxmysql and rsg-core (2.17.2 adds the Discord channel).
-2. In server.cfg, **replace `ensure chat` with `ensure rsg-chat`** and put it after rsg-core. If the native chat is still started, rsg-chat stops it and says so in the console.
+2. In server.cfg, **replace `ensure chat` with `ensure rsg-chat`** and put it after rsg-core. Also set `set resources_useSystemChat false`, otherwise the server can use its built-in chat next to this one. Then restart the whole server. If the native chat still runs, rsg-chat says so in the console after about 10 seconds; a script is not allowed to stop it.
 3. The table is created on the first start. To do it yourself, import `sql/rsg-chat.sql` and set `Config.AutoDatabase = false`.
 
 Settings: `shared/config.lua`. Language: `setr rsg_locale "en"` (en, de, el, es, fr, ja, nl, pl, pt-br, ro).
