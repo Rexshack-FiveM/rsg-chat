@@ -15,6 +15,7 @@ local function run()
     if running then return end
     running = true
     CreateThread(function()
+        local shown = false
         while next(bubbles) or next(typing) do
             local now, me, list, stack = GetGameTimer(), PlayerPedId(), {}, {}
             local pos = GetEntityCoords(me)
@@ -34,10 +35,11 @@ local function run()
             for src, till in pairs(typing) do
                 if now > till then typing[src] = nil else place(src, 't' .. src) end
             end
-            ChatUI.send({ action = 'bubbles', list = list })
-            Wait(0)
+            if #list > 0 or shown then ChatUI.send({ action = 'bubbles', list = list }) end
+            shown = #list > 0
+            Wait(shown and 0 or 100) -- nobody in view: look again a little later
         end
-        ChatUI.send({ action = 'bubbles', list = {} })
+        if shown then ChatUI.send({ action = 'bubbles', list = {} }) end
         running = false
     end)
 end
