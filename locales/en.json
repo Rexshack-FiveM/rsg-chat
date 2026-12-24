@@ -185,6 +185,8 @@
   "do_dealerfunds": "Show or change the dealership's funds",
   "do_importcar": "Order cars for the dealership",
   "do_businessrelease": "Put a business up for sale again. Without a name it lists the owned ones.",
+  "do_clubrelease": "Put a nightclub up for sale again. Without a name it lists the owned ones.",
+  "do_clubleave": "Leave the nightclub when the door does not work",
   "do_doorlock": "Open the door editor, or check the doors near you",
   "do_djstop": "Stop the music near you, or everywhere",
   "do_dance": "Dance to the music, or ask a player to dance along",

@@ -185,6 +185,8 @@
   "do_dealerfunds": "Das Geld des Autohauses anzeigen oder ändern",
   "do_importcar": "Autos für das Autohaus bestellen",
   "do_businessrelease": "Einen Betrieb wieder zum Verkauf stellen. Ohne Namen werden die verkauften gezeigt.",
+  "do_clubrelease": "Einen Nachtclub wieder zum Verkauf stellen. Ohne Namen werden die verkauften gezeigt.",
+  "do_clubleave": "Den Nachtclub verlassen, wenn die Tür nicht funktioniert",
   "do_doorlock": "Den Tür-Editor öffnen oder Türen in der Nähe prüfen",
   "do_djstop": "Die Musik in der Nähe oder überall stoppen",
   "do_dance": "Zur Musik tanzen oder einen Spieler zum Mittanzen auffordern",

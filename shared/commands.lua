@@ -50,7 +50,7 @@ Config.CommandHelp = {
     repset = { staff = true, 'player', pick('track', tracks), 'points' },
     represet = { staff = true, 'player', pick('track?', tracks, 'all') },
     repcheck = { staff = true, 'player' },
-    -- rsg-casino, rsg-dealership, rsg-business, rsg-doorlock, rsg-dj
+    -- rsg-casino, rsg-dealership, rsg-business, rsg-doorlock, rsg-nightclubs
     casinofunds = { staff = true, { 'option?', 'add', 'remove', 'set' }, 'amount?' },
     dealerfunds = { staff = true, 'change?' },
     importcar = { staff = true, 'model', 'amount?', 'minutes?' },
@@ -59,6 +59,8 @@ Config.CommandHelp = {
     doorlock = { staff = true, { 'option?', 'check' } },
     djstop = { staff = true, { 'option?', 'all' } },
     dance = { 'player?' },
+    clubrelease = { staff = true, { 'option?', 'mesa', 'missionrow', 'strawberry', 'vinewoodwest', 'cypress', 'delperro', 'airport', 'elysian', 'downtown', 'vespucci' } },
+    clubleave = {},
     -- staff tests of jobs and crimes
     policetest = { staff = true, help = 'do_test', { 'option?', 'suspect', 'pursuit', 'gang', 'drugs' } },
     cartheft = { staff = true, help = 'do_test', 'car', 'place?' },

@@ -185,6 +185,8 @@
   "do_dealerfunds": "Arată sau schimbă fondurile dealerului",
   "do_importcar": "Comandă mașini pentru dealer",
   "do_businessrelease": "Scoate din nou o afacere la vânzare. Fără nume le arată pe cele cu proprietar.",
+  "do_clubrelease": "Scoate din nou un club de noapte la vânzare. Fără nume le arată pe cele cu proprietar.",
+  "do_clubleave": "Ieși din clubul de noapte când ușa nu merge",
   "do_doorlock": "Deschide editorul de uși sau verifică ușile din apropiere",
   "do_djstop": "Oprește muzica din apropiere sau peste tot",
   "do_dance": "Dansează pe muzică sau invită un jucător",

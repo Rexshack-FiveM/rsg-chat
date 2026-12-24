@@ -185,6 +185,8 @@
   "do_dealerfunds": "Het geld van de autodealer tonen of veranderen",
   "do_importcar": "Auto's voor de autodealer bestellen",
   "do_businessrelease": "Een bedrijf weer te koop zetten. Zonder naam zie je welke een eigenaar hebben.",
+  "do_clubrelease": "Een nachtclub weer te koop zetten. Zonder naam zie je welke een eigenaar hebben.",
+  "do_clubleave": "De nachtclub verlaten als de deur niet werkt",
   "do_doorlock": "De deurbewerker openen of deuren in de buurt controleren",
   "do_djstop": "De muziek in de buurt of overal stoppen",
   "do_dance": "Op de muziek dansen of een speler meevragen",

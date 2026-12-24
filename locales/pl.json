@@ -185,6 +185,8 @@
   "do_dealerfunds": "Pokaż lub zmień środki salonu",
   "do_importcar": "Zamów auta do salonu",
   "do_businessrelease": "Wystaw firmę ponownie na sprzedaż. Bez nazwy pokazuje te z właścicielem.",
+  "do_clubrelease": "Wystaw klub nocny ponownie na sprzedaż. Bez nazwy pokazuje te z właścicielem.",
+  "do_clubleave": "Wyjdź z klubu nocnego, gdy drzwi nie działają",
   "do_doorlock": "Otwórz edytor drzwi lub sprawdź pobliskie drzwi",
   "do_djstop": "Zatrzymaj muzykę w pobliżu lub wszędzie",
   "do_dance": "Tańcz do muzyki lub zaproś gracza",

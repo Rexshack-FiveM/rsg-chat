@@ -185,6 +185,8 @@
   "do_dealerfunds": "Ver ou mudar os fundos do stand",
   "do_importcar": "Encomendar carros para o stand",
   "do_businessrelease": "Pôr um negócio à venda outra vez. Sem nome mostra os que têm dono.",
+  "do_clubrelease": "Pôr uma boate à venda outra vez. Sem nome mostra as que têm dono.",
+  "do_clubleave": "Sair da boate quando a porta não funciona",
   "do_doorlock": "Abrir o editor de portas ou verificar as próximas",
   "do_djstop": "Parar a música perto de ti ou em todo o lado",
   "do_dance": "Dançar ao som da música ou convidar um jogador",

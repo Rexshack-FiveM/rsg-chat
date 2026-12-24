@@ -185,6 +185,8 @@
   "do_dealerfunds": "Ver o cambiar los fondos del concesionario",
   "do_importcar": "Pedir coches para el concesionario",
   "do_businessrelease": "Poner un negocio a la venta otra vez. Sin nombre muestra los que tienen dueño.",
+  "do_clubrelease": "Poner una discoteca a la venta otra vez. Sin nombre muestra las que tienen dueño.",
+  "do_clubleave": "Salir de la discoteca cuando la puerta no funciona",
   "do_doorlock": "Abrir el editor de puertas o revisar las cercanas",
   "do_djstop": "Parar la música cercana o en todas partes",
   "do_dance": "Bailar con la música o invitar a un jugador a bailar",
