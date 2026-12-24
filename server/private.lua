@@ -60,6 +60,7 @@ if C.report then
             TriggerClientEvent('chat:addMessage', id, { mode = 'report', src = src, plain = true, incoming = true, args = { ('%s / %s'):format(label(src), Chat.characterName(src)), text } })
             notify(id, 'report_new', 'warn', label(src))
         end
+        TriggerEvent('rsg-chat:server:report', src, text) -- server-only: rsg-admin keeps it in its Reports tab
         notify(src, 'report_sent', 'success')
         Chat.log(Config.LogReport, 'report', { src = src, title = 'Player report', text = text, level = 'warn' })
     end, false)

@@ -126,6 +126,9 @@ None of this has been confirmed in the game yet.
 - Whether the chat covers other parts of the screen.
 - Push-to-talk does not work while the text box is open, because the keyboard is used for typing.
 
+## 1.1.2
+Each `/report` also fires the server-only event `rsg-chat:server:report (src, text)`; rsg-admin 1.9.0 keeps the reports in its Reports tab.
+
 ## Support
 - https://buymeacoffee.com/rexshack
 - https://rexshack.tebex.store
