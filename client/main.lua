@@ -84,6 +84,12 @@ RegisterNUICallback('prefs', function(data, cb)
     cb({})
     if type(data) == 'table' then SetResourceKvp(PREFS, json.encode(data)) end
 end)
+-- A list for the command helper. The server decides who gets which.
+local LISTS = { player = true, job = true, item = true }
+RegisterNUICallback('choices', function(data, cb)
+    local kind = type(data) == 'table' and data.kind
+    cb(ChatUI.open and LISTS[kind] and Callback.await(kind) or {})
+end)
 RegisterNUICallback('sound', function(_, cb)
     cb({})
     PlaySoundFrontend(-1, 'Text_Arrive_Tone', 'Phone_SoundSet_Default', true)

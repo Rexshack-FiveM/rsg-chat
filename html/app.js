@@ -30,7 +30,7 @@ const MAX_MESSAGES = 200;
 let labels = {}, prefs = {}, defaults = {}, commands = {}, maxLength = 250;
 let channels = {}, usable = [], staff = false, me = { id: 0, name: '' };
 let messages = [], tab = 'all', channel = 'say', unread = {}, templates = {}, modes = {};
-let suggestions = new Map(), removed = new Set();
+let suggestions = new Map(), base = new Map(), removed = new Set(); // base: shared/commands.lua
 let open = false, covered = false, history = [], historyAt = -1, draft = '', isTyping = false, panel = null, fadeTimer = 0, pinned = true;
 let ui = null;
 const T = (k, ...a) => { let i = 0; return (labels[k] || k).replace(/%[sd]/g, () => a[i++] ?? ''); };
@@ -182,23 +182,107 @@ function typing() {
   const on = open && v.trim() !== '' && !!(c && c.range) && (!v.startsWith('/') || v.includes(' '));
   if (on !== isTyping) { isTyping = on; post('typing', { on }); }
 }
+const named = name => !removed.has(name) && suggestions.has(name) ? described(suggestions.get(name)) : null;
+// What a resource says about its own command goes first; the list of the framework fills in what is missing.
+function described(s) {
+  const b = base.get(s.name);
+  if (!b || (s.params.length && s.params.length !== b.params.length)) return s;
+  return { name: s.name, help: s.help || b.help, params: b.params.map((p, i) => ({ ...p, ...s.params[i], help: (s.params[i] && s.params[i].help) || p.help })) };
+}
 function matches() {
   const v = ui.input.value;
-  if (!v.startsWith('/') || v.length < 2) return [];
-  const word = v.split(' ')[0].toLowerCase(), spaced = v.includes(' ');
-  return [...suggestions.values()].filter(s => !removed.has(s.name) && (spaced ? s.name.toLowerCase() === word : s.name.toLowerCase().startsWith(word)))
-    .sort((a, b) => a.name.length - b.name.length || a.name.localeCompare(b.name)).slice(0, 6);
+  if (!v.startsWith('/') || v.length < 2 || /\s/.test(v)) return [];
+  const word = v.toLowerCase();
+  return [...suggestions.keys()].filter(n => !removed.has(n) && n.toLowerCase().startsWith(word))
+    .sort((a, b) => a.length - b.length || a.localeCompare(b)).slice(0, 6).map(named);
 }
+
+/* The command helper: which argument is being typed, and what can be picked for it. */
+const lists = {}; // kind -> { at, data }, from the server
+function fetchList(kind) {
+  const l = lists[kind];
+  if (l && Date.now() - l.at < 15000) return l.data;
+  lists[kind] = { at: Date.now(), data: l ? l.data : null };
+  post('choices', { kind }).then(r => r && r.json()).then(r => {
+    lists[kind].data = Array.isArray(r) && r.length ? r : null;
+    if (open) drawSuggestions();
+  }).catch(() => {});
+  return lists[kind].data;
+}
+function choicesFor(cmd, i) {
+  const p = cmd.params[i];
+  let out = (Array.isArray(p.options) ? p.options : []).map(o => o && typeof o === 'object' ? o : { value: o });
+  if (['player', 'job', 'item'].includes(p.type)) { const l = fetchList(p.type); if (!l) return null; out = out.concat(l); }
+  if (p.type === 'grade') {
+    const at = cmd.params.findIndex(x => x.type === 'job'), job = at >= 0 && (fetchList('job') || []).find(j => String(j.value) === cmd.words[at]);
+    if (!job) return null;
+    out = out.concat(job.grades || []);
+  }
+  return out.length ? out.map(o => ({ value: String(o.value), label: o.label ? String(o.label) : '', grades: o.grades })) : null;
+}
+function command() {
+  const v = ui.input.value, m = /^(\/\S+)\s/.exec(v);
+  if (!m) return null;
+  const s = named(m[1]) || named(m[1].toLowerCase());
+  if (!s) return null;
+  const words = v.split(/\s+/).slice(1), at = words.length - 1, last = s.params.length - 1, end = s.params[last];
+  return { ...s, words, now: at <= last ? at : end && (!end.type || end.type === 'text') ? last : -1 };
+}
+function filtered(cmd) {
+  if (cmd.now < 0 || cmd.words.length - 1 > cmd.now) return [];
+  const q = cmd.words[cmd.now].toLowerCase(), all = choicesFor(cmd, cmd.now) || [];
+  const rank = o => { const v = o.value.toLowerCase(), l = o.label.toLowerCase(); return v === q ? 0 : v.startsWith(q) ? 1 : l.startsWith(q) ? 2 : l.includes(q) || v.includes(q) ? 3 : 4; };
+  const out = q ? all.map(o => [rank(o), o]).filter(([r]) => r < 4).sort((a, b) => a[0] - b[0]).map(([, o]) => o) : all;
+  return out.length === 1 && out[0].value.toLowerCase() === q ? [] : out.slice(0, 60);
+}
+// Why a word that was typed cannot be right, or null.
+function wrong(cmd, i) {
+  const p = cmd.params[i], w = cmd.words[i];
+  if (!w || p.optional) return null;
+  if (p.type === 'number') return Number.isFinite(Number(w)) ? null : T('ui_number');
+  if (i === cmd.now || !(p.options || ['player', 'job', 'item'].includes(p.type))) return null;
+  const all = choicesFor(cmd, i);
+  return all && !all.some(o => o.value.toLowerCase() === w.toLowerCase()) ? T('ui_unknown') : null;
+}
+let choices = [], chosen = -1, warned = '';
 function drawSuggestions() {
-  const list = matches(), parts = ui.input.value.split(' ').length - 2;
-  ui.suggest.hidden = !list.length;
-  ui.suggest.replaceChildren(...list.map(s => {
-    const params = s.params || [], cur = Math.min(parts, params.length - 1);
-    const help = parts >= 0 && params[cur] && params[cur].help ? params[cur].help : s.help;
-    return h('button', { class: 'sug', tabIndex: -1, onclick: () => complete(s) }, h('b', {}, s.name), params.map((p, i) => h('span', { class: i === cur ? 'param now' : 'param' }, ` [${p.name}]`)), help && h('small', {}, help));
-  }));
+  const cmd = command();
+  choices = cmd ? filtered(cmd).map(o => ({ value: o.value, label: o.label, run: () => fill(cmd, o.value) })) : matches().map(s => ({ s, run: () => complete(s) }));
+  if (chosen >= choices.length) chosen = -1;
+  const option = (o, i, cls, ...kids) => h('button', { class: cls + (i === chosen ? ' on' : ''), role: 'option', 'aria-selected': String(i === chosen), tabIndex: -1, onclick: o.run }, ...kids);
+  ui.suggest.hidden = !cmd && !choices.length;
+  if (ui.suggest.hidden) return ui.suggest.replaceChildren();
+  if (!cmd) {
+    return ui.suggest.replaceChildren(h('div', { class: 'choices', role: 'listbox' }, choices.map((o, i) => option(o, i, 'sug', h('b', {}, o.s.name),
+      o.s.params.map(p => h('span', { class: 'param' }, p.optional ? ` (${p.name})` : ` [${p.name}]`)), o.s.help && h('small', {}, o.s.help)))));
+  }
+  const p = cmd.params[cmd.now], typed = cmd.words.filter(Boolean).length;
+  const chips = cmd.params.map((x, i) => {
+    const w = i === cmd.params.length - 1 ? cmd.words.slice(i).join(' ') : cmd.words[i], bad = wrong(cmd, i), done = w && i !== cmd.now;
+    return h('span', { class: 'arg' + (i === cmd.now ? ' now' : '') + (bad ? ' bad' : done ? ' done' : ''), title: bad || x.name }, bad ? '! ' : done ? '✓ ' : '', done ? w : x.optional ? `(${x.name})` : x.name);
+  });
+  const why = p && wrong(cmd, cmd.now), left = missing(cmd);
+  const info = warned && warned === clean() && left ? h('p', { class: 'warn', role: 'alert' }, '! ' + T('ui_missing', left.name))
+    : p ? h('p', { 'aria-live': 'polite' }, h('b', {}, p.name), typeof p.optional === 'boolean' && h('i', { class: 'need' }, T(p.optional ? 'ui_optional' : 'ui_required')), why ? h('span', { class: 'warn' }, ' ! ' + why) : p.help && ' ' + p.help)
+      : cmd.params.length > 0 && typed >= cmd.params.length && h('p', {}, T('ui_done'));
+  ui.suggest.replaceChildren(h('div', { class: 'helper' }, h('div', { class: 'line' }, h('b', {}, cmd.name), chips), cmd.help && h('small', {}, cmd.help), info),
+    ...(choices.length ? [h('div', { class: 'choices', role: 'listbox', 'aria-label': p.name }, choices.map((o, i) => option(o, i, 'pick', h('b', {}, o.value), o.label && o.label !== o.value && h('span', {}, o.label)))), h('small', { class: 'keys' }, T('ui_keys'))] : []));
+  const on = ui.suggest.querySelector('.on');
+  if (on) on.scrollIntoView({ block: 'nearest' });
 }
-function complete(s) { ui.input.value = s.name + ' '; changed(); ui.input.focus(); }
+// The argument that is still needed. Only commands that say which ones are required are checked.
+function missing(cmd) {
+  const need = cmd.params.filter(p => p.optional === false).length, given = cmd.words.filter(Boolean).length;
+  return given < need ? cmd.params.slice(given).find(p => p.optional === false) : null;
+}
+function fill(cmd, value) {
+  const v = ui.input.value;
+  chosen = -1;
+  setInput(v.slice(0, v.length - cmd.words[cmd.now].length) + value + (cmd.now < cmd.params.length - 1 ? ' ' : ''));
+  ui.input.focus();
+}
+function complete(s) { chosen = -1; setInput(s.name + (s.params.length ? ' ' : '')); ui.input.focus(); }
+const clean = () => ui.input.value.replace(/\s+/g, ' ').trim();
 function grow() { ui.input.style.height = 'auto'; ui.input.style.height = Math.min(ui.input.scrollHeight, 110) + 'px'; }
 function changed() {
   const n = [...ui.input.value].length;
@@ -209,19 +293,27 @@ function changed() {
 function setInput(v) { ui.input.value = v; changed(); ui.input.setSelectionRange(v.length, v.length); }
 function insert(s) { const i = ui.input; i.setRangeText(s, i.selectionStart, i.selectionEnd, 'end'); changed(); i.focus(); }
 function submit() {
-  const text = ui.input.value.replace(/\s+/g, ' ').trim();
+  const text = clean();
   if (!text) return post('close');
+  if (text.startsWith('/') && warned !== text) {
+    if (!/\s/.test(ui.input.value)) ui.input.value += ' ';
+    const cmd = command();
+    if (cmd && missing(cmd)) { warned = text; setInput(text + ' '); return ui.input.focus(); } // a second Enter sends it anyway
+  }
   if (history[0] !== text) history.unshift(text);
   history.length = Math.min(history.length, 50);
   post('submit', { text, channel });
 }
 function key(e) {
   if (e.isComposing) return; // still choosing a character (Japanese and others)
-  if (e.key === 'Enter') { e.preventDefault(); submit(); }
+  if (e.key === 'Enter') { e.preventDefault(); if (choices[chosen]) choices[chosen].run(); else submit(); }
   else if (e.key === 'Tab') {
     e.preventDefault();
-    const list = matches();
-    if (list.length && !ui.input.value.includes(' ')) complete(list[0]); else cycle(e.shiftKey ? -1 : 1);
+    if (choices.length) choices[Math.max(0, chosen)].run(); else if (!ui.input.value.startsWith('/')) cycle(e.shiftKey ? -1 : 1);
+  } else if ((e.key === 'ArrowUp' || e.key === 'ArrowDown') && choices.length && historyAt === -1) {
+    e.preventDefault();
+    chosen = e.key === 'ArrowDown' ? (chosen + 1) % choices.length : (chosen <= 0 ? choices.length : chosen) - 1;
+    drawSuggestions();
   } else if (e.key === 'ArrowUp' || e.key === 'ArrowDown') {
     e.preventDefault();
     if (historyAt === -1) draft = ui.input.value;
@@ -295,7 +387,7 @@ function build() {
   ui.list = h('div', { class: 'list', role: 'log', onscroll: () => { pinned = ui.list.scrollHeight - ui.list.scrollTop - ui.list.clientHeight < 30; if (pinned) ui.more.hidden = true; } });
   ui.more = h('button', { class: 'more', hidden: true, onclick: () => { bottom(); ui.input.focus(); } }, icon('down'), T('new_messages'));
   ui.channel = h('button', { class: 'channel', title: T('switch_channel'), onclick: () => { cycle(1); ui.input.focus(); } });
-  ui.input = h('textarea', { class: 'input', rows: 1, maxLength: 1000, spellcheck: false, placeholder: T('placeholder'), 'aria-label': T('placeholder'), oninput: () => { historyAt = -1; changed(); }, onkeydown: key });
+  ui.input = h('textarea', { class: 'input', rows: 1, maxLength: 1000, spellcheck: false, placeholder: T('placeholder'), 'aria-label': T('placeholder'), oninput: () => { historyAt = -1; chosen = -1; changed(); }, onkeydown: key });
   ui.count = h('span', { class: 'count' });
   ui.suggest = h('div', { class: 'suggest', hidden: true });
   const ib = (name, text, fn) => h('button', { class: 'ib', title: text, 'aria-label': text, onclick: fn }, icon(name));
@@ -314,7 +406,7 @@ const ACTIONS = {
     build(); applyPrefs(); drawTabs(); drawChannel(); refresh();
   },
   access({ data }) { usable = (data.channels || []).filter(c => channels[c.id]); staff = data.staff === true; me = { id: data.id, name: data.name || '' }; drawTabs(); drawChannel(); },
-  open() { open = true; historyAt = -1; draft = ''; setInput(''); drawChannel(); bottom(); refresh(); },
+  open() { open = true; historyAt = -1; draft = ''; chosen = -1; warned = ''; setInput(''); drawChannel(); bottom(); refresh(); },
   focus() { ui.input.focus(); },
   close() { open = false; isTyping = false; shut(); setInput(''); ui.input.blur(); bottom(); refresh(true); },
   toggle() {
@@ -325,7 +417,8 @@ const ACTIONS = {
     ui.note = h('div', { class: 'note', role: 'status' }, `${T('set_visibility')}: ${T('vis_' + next)}`);
     ui.note.dataset.pos = prefs.position;
     document.body.append(ui.note);
-    ui.noteTimer = setTimeout(() => ui.note.remove(), 1800);
+    const note = ui.note;
+    ui.noteTimer = setTimeout(() => note.remove(), 1800);
   },
   cover({ on }) { covered = on; $('#bubbles').hidden = on; refresh(); },
   clear() { messages = []; unread = {}; ui.list.replaceChildren(); drawTabs(); },
@@ -334,7 +427,8 @@ const ACTIONS = {
     for (const s of Array.isArray(list) ? list : [list]) {
       if (!s || typeof s.name !== 'string') continue;
       const params = Array.isArray(s.params) ? s.params.filter(p => p && p.name) : [], old = suggestions.get(s.name);
-      if (s.help || params.length) { removed.delete(s.name); suggestions.set(s.name, { name: s.name, help: String(s.help || ''), params }); }
+      if (s.base) { base.set(s.name, { name: s.name, help: String(s.help || ''), params }); if (!old) suggestions.set(s.name, { name: s.name, help: '', params: [] }); }
+      else if (s.help || params.length) { removed.delete(s.name); suggestions.set(s.name, { name: s.name, help: String(s.help || ''), params }); }
       else if (!old) suggestions.set(s.name, { name: s.name, help: '', params: [] });
     }
     if (open) drawSuggestions();

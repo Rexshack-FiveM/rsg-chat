@@ -5,7 +5,7 @@
 Replaces the native chat with one made for roleplay: local talking, actions, OOC, job channels, private messages, reports and moderation. Resources made for the native chat keep working without changes.
 
 ## For players
-Press **T** to write, **Enter** to send, **Esc** to close. **Tab** switches the channel, or finishes a command that starts with `/`. **Up** and **Down** bring back what you sent before.
+Press **T** to write, **Enter** to send, **Esc** to close. **Tab** switches the channel, or finishes a command that starts with `/`. **Up** and **Down** bring back what you sent before, or choose from the list when one is shown.
 
 | Command | What it does |
 |---|---|
@@ -24,6 +24,11 @@ Press **T** to write, **Enter** to send, **Esc** to close. **Tab** switches the 
 - Click a name for a private message, a mention, ignore or copy. `@id` or `@firstname` in a message marks it for that player.
 - The cog changes place, size, text size, background, fading, times, sound and which channels you see.
 - Dots above a head mean that player is typing.
+
+### Help with commands
+Type a command and a space, and the chat shows each argument in turn: what it is, and whether it can be left out. Players, jobs, grades, items and fixed options can be picked from a list with **Up**, **Down** and **Tab**, or with the mouse. Typing part of a name searches the list. A word that cannot be right gets a `!`. When something required is missing, the first Enter says what, and a second Enter sends the command anyway.
+
+The commands of the `rsg-` resources are described in `shared/commands.lua`. Lists of jobs and items are only for staff.
 
 ## For staff
 `/staff` or `/a` (staff chat), `/chatmute [id] [minutes] [reason]` (0 minutes is permanent), `/chatunmute [id]`, `/clearchat`. Permission: `rsg.admin` or `rsg.mod`. Mutes are saved, so leaving the server does not end them. Muted players can still use `/report`.

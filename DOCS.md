@@ -36,6 +36,7 @@ Length (`MaxLength`), speed and repeats (`Spam`), links (`BlockLinks`), words (`
 | `Typing`, `BubbleTime` | Dots and text above heads |
 | `ShowJoins` | Joining and leaving: `'all'`, `'staff'` or `false` |
 | `HideSuggestions` | Commands that are not suggested |
+| `HelperPlayers` | Who can pick a player from a list of account names: `'all'` or `'staff'`. Staff also see character names |
 | `Defaults` | What new players start with. Their own choice is kept on their computer |
 | `Log...` | Discord log switches |
 
@@ -53,6 +54,27 @@ rsg-chat provides `chat`, so `exports.chat`, `dependency 'chat'` and these keep 
 TriggerClientEvent('chat:addMessage', src, { color = { 255, 120, 0 }, args = { 'Server', 'Restart in ^110^7 minutes' } })
 TriggerEvent('chat:addSuggestion', '/mycommand', 'What it does', { { name = 'id', help = 'player ID' } })
 ```
+
+### Describing a command
+The helper prompts for the arguments of any command that has a suggestion. The fields of the native chat (`name`, `help`) are enough; these are extra, and the native chat ignores them:
+
+| Field of an argument | Meaning |
+|---|---|
+| `optional` | `true`: can be left out. `false`: required, the chat warns when it is missing. Not set: nothing is said |
+| `type` | `'player'`, `'job'`, `'grade'` (of the job typed before it), `'item'`: pick from a list. `'number'`: checked. `'word'`. `'text'`: the rest of the line |
+| `options` | A list to pick from: `{ 'on', 'off' }` or `{ { value = 'on', label = 'Turn it on' } }` |
+
+```lua
+TriggerEvent('chat:addSuggestion', '/fine', 'Fine a player', {
+    { name = 'id', help = 'who', type = 'player', optional = false },
+    { name = 'amount', help = 'in dollars', type = 'number', optional = false },
+    { name = 'reason', help = '', type = 'text', optional = true },
+})
+```
+
+`shared/commands.lua` describes the commands of the framework that do not do this themselves. The format is explained at the top of the file. What a resource sends goes first, and the list only fills in what is missing. A command renamed in the config of its resource has to be renamed in this list too. The fixed options there (weather types, reputation types and so on) follow the default configs. Commands with `staff = true` are only suggested to staff.
+
+Lists come from the server (`server/helper.lua`): players for everybody (`HelperPlayers`), jobs and items for staff only. The helper only helps with typing; every command still checks its own arguments and permissions.
 
 Differences from the native chat:
 - Templates are rebuilt from a list of safe tags and attributes. Scripts, `onclick`, `position` and `url()` in a style are left out; pictures must be `https://`, `nui://` or `data:`.
@@ -100,6 +122,7 @@ None of this has been confirmed in the game yet.
 - T opens the chat, the letter does not end up in the text box, and Esc does not open the pause menu.
 - Text and dots above heads sit at the right height, on foot and in cars.
 - The sound for a private message.
+- The command helper: the lists of players, jobs and items, and that it does not cover the map.
 - Whether the chat covers other parts of the screen.
 - Push-to-talk does not work while the text box is open, because the keyboard is used for typing.
 

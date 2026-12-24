@@ -61,6 +61,9 @@ Config.BubbleTime = 7000        -- ms a /me, /do or /try stays above the head
 Config.ShowJoins = 'staff'      -- players joining and leaving: 'all', 'staff' or false
 Config.HideSuggestions = { '^[%+%-_]', '^hotbar%d', '^rsgchat$' } -- commands that are not suggested (Lua patterns)
 
+-- The command helper. The arguments of the framework's commands are in shared/commands.lua.
+Config.HelperPlayers = 'all'    -- who can pick a player from a list of names: 'all' (account names) or 'staff'. Others type the ID
+
 -- What new players start with. Players change it with the cog in the chat.
 Config.Defaults = {
     visibility = 'active',      -- 'active' (fades out), 'always' or 'hidden'
