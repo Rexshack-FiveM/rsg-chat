@@ -129,6 +129,12 @@ None of this has been confirmed in the game yet.
 ## 1.1.2
 Each `/report` also fires the server-only event `rsg-chat:server:report (src, text)`; rsg-admin 1.9.0 keeps the reports in its Reports tab.
 
+## 1.1.6
+The command helper knows `/gang`, `/g` and `/gangadmin` of rsg-gangs, which also adds the chat mode `gang` through `registerMode`.
+
+## 1.1.7
+The command helper knows `/gangwarrant` of rsg-gangs.
+
 ## Support
 - https://buymeacoffee.com/rexshack
 - https://rexshack.tebex.store

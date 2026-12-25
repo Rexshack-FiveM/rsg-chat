@@ -46,6 +46,12 @@ See DOCS.md for details.
 Uses the shared webhook system of rsg-core, channel `chat`. Set `set rsg_webhook_chat "https://discord.com/api/webhooks/..."` (or the default `set rsg_webhook`) in server.cfg. Nothing is sent until a webhook is set.
 Logged: reports (`Config.LogReport`), mutes (`Config.LogMute`), clearing the chat (`Config.LogClear`), adverts (`Config.LogAd`) and, off by default, OOC (`Config.LogOoc`). Private messages, job chat and staff chat are never logged.
 
+## 1.1.6
+The command helper knows `/gang`, `/g` and `/gangadmin` of rsg-gangs, which also adds the chat mode `gang` through `registerMode`.
+
+## 1.1.7
+The command helper knows `/gangwarrant` of rsg-gangs.
+
 ## Support
 - https://buymeacoffee.com/rexshack
 - https://rexshack.tebex.store

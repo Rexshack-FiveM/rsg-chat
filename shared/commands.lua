@@ -63,6 +63,9 @@ Config.CommandHelp = {
     clubleave = {},
     plantleave = {},
     warehouseleave = {},
+    g = { 'text' },
+    gangwarrant = { 'tag?' },
+    gangadmin = { staff = true, { 'option', 'list', 'end', 'zone', 'influence', 'stop' }, 'text?' },
     traceserial = { 'serial' },
     -- staff tests of jobs and crimes
     policetest = { staff = true, help = 'do_test', { 'option?', 'suspect', 'pursuit', 'gang', 'drugs' } },
