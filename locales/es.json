@@ -190,5 +190,8 @@
   "do_doorlock": "Abrir el editor de puertas o revisar las cercanas",
   "do_djstop": "Parar la música cercana o en todas partes",
   "do_dance": "Bailar con la música o invitar a un jugador a bailar",
-  "do_test": "Prueba del staff: prepara esta actividad para ti"
+  "do_test": "Prueba del staff: prepara esta actividad para ti",
+  "do_plantleave": "Salir de la fábrica de armas si la puerta no funciona",
+  "do_warehouseleave": "Salir del almacén si la puerta no funciona",
+  "do_traceserial": "Policía: averiguar quién compró un arma"
 }

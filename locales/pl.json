@@ -190,5 +190,8 @@
   "do_doorlock": "Otwórz edytor drzwi lub sprawdź pobliskie drzwi",
   "do_djstop": "Zatrzymaj muzykę w pobliżu lub wszędzie",
   "do_dance": "Tańcz do muzyki lub zaproś gracza",
-  "do_test": "Test ekipy: przygotowuje tę aktywność dla ciebie"
+  "do_test": "Test ekipy: przygotowuje tę aktywność dla ciebie",
+  "do_plantleave": "Wyjdź z fabryki broni, gdy drzwi nie działają",
+  "do_warehouseleave": "Wyjdź z magazynu, gdy drzwi nie działają",
+  "do_traceserial": "Policja: sprawdź, kto kupił broń"
 }

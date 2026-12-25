@@ -190,5 +190,8 @@
   "do_doorlock": "Den Tür-Editor öffnen oder Türen in der Nähe prüfen",
   "do_djstop": "Die Musik in der Nähe oder überall stoppen",
   "do_dance": "Zur Musik tanzen oder einen Spieler zum Mittanzen auffordern",
-  "do_test": "Team-Test: macht diese Aktivität für dich bereit"
+  "do_test": "Team-Test: macht diese Aktivität für dich bereit",
+  "do_plantleave": "Die Waffenfabrik verlassen, wenn die Tür nicht geht",
+  "do_warehouseleave": "Das Lager verlassen, wenn die Tür nicht geht",
+  "do_traceserial": "Polizei: Käufer einer Waffe ermitteln"
 }

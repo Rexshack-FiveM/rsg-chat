@@ -190,5 +190,8 @@
   "do_doorlock": "Deschide editorul de uși sau verifică ușile din apropiere",
   "do_djstop": "Oprește muzica din apropiere sau peste tot",
   "do_dance": "Dansează pe muzică sau invită un jucător",
-  "do_test": "Test staff: pregătește această activitate pentru tine"
+  "do_test": "Test staff: pregătește această activitate pentru tine",
+  "do_plantleave": "Ieși din fabrica de arme dacă ușa nu merge",
+  "do_warehouseleave": "Ieși din depozit dacă ușa nu merge",
+  "do_traceserial": "Poliție: află cine a cumpărat o armă"
 }

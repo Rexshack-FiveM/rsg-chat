@@ -190,5 +190,8 @@
   "do_doorlock": "Open the door editor, or check the doors near you",
   "do_djstop": "Stop the music near you, or everywhere",
   "do_dance": "Dance to the music, or ask a player to dance along",
-  "do_test": "Staff test: gets this activity ready for you"
+  "do_test": "Staff test: gets this activity ready for you",
+  "do_plantleave": "Leave the weapons plant when the door does not work",
+  "do_warehouseleave": "Leave the warehouse when the door does not work",
+  "do_traceserial": "Police: find out who bought a weapon"
 }
