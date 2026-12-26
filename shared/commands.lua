@@ -76,6 +76,8 @@ Config.CommandHelp = {
     policetest = { staff = true, help = 'do_test', { 'option?', 'suspect', 'pursuit', 'gang', 'drugs' } },
     firetest = { staff = true, help = 'do_test', { 'option?', 'car', 'house', 'bin', 'spill', 'gas', 'cat' } },
     paperround = { staff = true, help = 'do_test', { 'place', 'davis', 'burro', 'mirror', 'vespucci', 'rockford', 'richman', 'vinewood' } },
+    vanrun = { staff = true, help = 'do_test', { 'place', 'ambush' } },
+    medrun = { staff = true, help = 'do_test', 'place' },
     cartheft = { staff = true, help = 'do_test', 'car', 'place?' },
     getaway = { staff = true, help = 'do_test', { 'option', 'quiet', 'busy', 'hot' }, 'place?' },
     chopshop = { staff = true, help = 'do_test', 'model?' },

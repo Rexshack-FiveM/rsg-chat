@@ -162,3 +162,6 @@ The command helper knows `/shopleave`, `/shopwarrant` and, for staff, `/weedshop
 
 ## 1.2.5: helicopter tours commands
 The command helper knows `/toursleave` and, for staff, `/helitours` of rsg-helitours.
+
+## 1.2.6: armoured van and medicine courier commands
+The command helper knows `/vanrun` of rsg-armouredvan and `/medrun` of rsg-medcourier, both for staff.
