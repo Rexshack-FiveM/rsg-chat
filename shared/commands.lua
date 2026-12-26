@@ -80,6 +80,7 @@ Config.CommandHelp = {
     stashhouse = { staff = true, help = 'do_test', 'place' },
     storerobbery = { staff = true, help = 'do_test', 'place' },
     streetdealer = { staff = true, help = 'do_test', 'place' },
+    cctvadmin = { staff = true, help = 'do_test', { 'option', 'cam', 'box', 'repair', 'delete' }, 'place?' },
     druglab = { staff = true, help = 'do_test', { 'place', 'grow', 'supplies', 'heat', 'check' } },
     -- without arguments, only here so players do not see them
     acstrikes = { staff = true }, economy = { staff = true }, freezetime = { staff = true }, freezeweather = { staff = true }, blackout = { staff = true },

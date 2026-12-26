@@ -135,6 +135,9 @@ The command helper knows `/gang`, `/g` and `/gangadmin` of rsg-gangs, which also
 ## 1.1.7
 The command helper knows `/gangwarrant` of rsg-gangs.
 
+## 1.1.8
+The command helper knows `/cctvadmin` of rsg-cctv.
+
 ## Support
 - https://buymeacoffee.com/rexshack
 - https://rexshack.tebex.store
