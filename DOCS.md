@@ -153,3 +153,12 @@ The command helper knows `/paperround` of rsg-newspaper.
 ## Support
 - https://buymeacoffee.com/rexshack
 - https://rexshack.tebex.store
+
+## 1.2.3: car wash commands
+The command helper knows `/washleave`, `/washwarrant` and, for staff, `/carwash` of rsg-carwash.
+
+## 1.2.4: weed shop commands
+The command helper knows `/shopleave`, `/shopwarrant` and, for staff, `/weedshop` of rsg-weedshop.
+
+## 1.2.5: helicopter tours commands
+The command helper knows `/toursleave` and, for staff, `/helitours` of rsg-helitours.

@@ -198,5 +198,10 @@
   "do_test": "Prueba del staff: prepara esta actividad para ti",
   "do_plantleave": "Salir de la fábrica de armas si la puerta no funciona",
   "do_warehouseleave": "Salir del almacén si la puerta no funciona",
-  "do_traceserial": "Policía: averiguar quién compró un arma"
+  "do_traceserial": "Policía: averiguar quién compró un arma",
+  "do_washleave": "Salir de la oficina del lavadero cuando la puerta no funciona",
+  "do_washwarrant": "Policía: pedir una orden de registro para el lavadero",
+  "do_shopleave": "Salir de la tienda de marihuana cuando la puerta no funciona",
+  "do_shopwarrant": "Policía: pedir una orden de registro para la tienda de marihuana",
+  "do_toursleave": "Sal de la oficina de los tours cuando la puerta no funcione"
 }

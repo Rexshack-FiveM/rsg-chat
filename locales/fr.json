@@ -198,5 +198,10 @@
   "do_test": "Test du staff : prépare cette activité pour toi",
   "do_plantleave": "Quitter l'usine d'armes si la porte ne marche pas",
   "do_warehouseleave": "Quitter l'entrepôt si la porte ne marche pas",
-  "do_traceserial": "Police : trouver l'acheteur d'une arme"
+  "do_traceserial": "Police : trouver l'acheteur d'une arme",
+  "do_washleave": "Quitter le bureau de la station de lavage quand la porte ne marche pas",
+  "do_washwarrant": "Police : demander un mandat pour fouiller la station de lavage",
+  "do_shopleave": "Quitter la boutique de cannabis quand la porte ne marche pas",
+  "do_shopwarrant": "Police : demander un mandat pour fouiller la boutique de cannabis",
+  "do_toursleave": "Quitter le bureau des visites quand la porte ne marche pas"
 }

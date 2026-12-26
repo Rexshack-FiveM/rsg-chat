@@ -198,5 +198,10 @@
   "do_test": "Test ekipy: przygotowuje tę aktywność dla ciebie",
   "do_plantleave": "Wyjdź z fabryki broni, gdy drzwi nie działają",
   "do_warehouseleave": "Wyjdź z magazynu, gdy drzwi nie działają",
-  "do_traceserial": "Policja: sprawdź, kto kupił broń"
+  "do_traceserial": "Policja: sprawdź, kto kupił broń",
+  "do_washleave": "Wyjdź z biura myjni, gdy drzwi nie działają",
+  "do_washwarrant": "Policja: wystąp o nakaz przeszukania myjni",
+  "do_shopleave": "Wyjdź ze sklepu z marihuaną, gdy drzwi nie działają",
+  "do_shopwarrant": "Policja: wystąp o nakaz przeszukania sklepu z marihuaną",
+  "do_toursleave": "Wyjdź z biura wycieczek, gdy drzwi nie działają"
 }
