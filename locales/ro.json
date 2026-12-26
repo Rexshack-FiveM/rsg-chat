@@ -203,5 +203,7 @@
   "do_washwarrant": "Poliție: cere un mandat pentru percheziția spălătoriei",
   "do_shopleave": "Ieși din magazinul de canabis când ușa nu funcționează",
   "do_shopwarrant": "Poliție: cere un mandat pentru percheziția magazinului de canabis",
-  "do_toursleave": "Ieși din biroul tururilor când ușa nu funcționează"
+  "do_toursleave": "Ieși din biroul tururilor când ușa nu funcționează",
+  "do_races": "Trasee, curse deschise și clasamente",
+  "do_leaverace": "Părăsește cursa în care ești"
 }

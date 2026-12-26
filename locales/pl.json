@@ -203,5 +203,7 @@
   "do_washwarrant": "Policja: wystąp o nakaz przeszukania myjni",
   "do_shopleave": "Wyjdź ze sklepu z marihuaną, gdy drzwi nie działają",
   "do_shopwarrant": "Policja: wystąp o nakaz przeszukania sklepu z marihuaną",
-  "do_toursleave": "Wyjdź z biura wycieczek, gdy drzwi nie działają"
+  "do_toursleave": "Wyjdź z biura wycieczek, gdy drzwi nie działają",
+  "do_races": "Trasy, otwarte wyścigi i najlepsze czasy",
+  "do_leaverace": "Opuść swój wyścig"
 }

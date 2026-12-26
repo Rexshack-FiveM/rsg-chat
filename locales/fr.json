@@ -203,5 +203,7 @@
   "do_washwarrant": "Police : demander un mandat pour fouiller la station de lavage",
   "do_shopleave": "Quitter la boutique de cannabis quand la porte ne marche pas",
   "do_shopwarrant": "Police : demander un mandat pour fouiller la boutique de cannabis",
-  "do_toursleave": "Quitter le bureau des visites quand la porte ne marche pas"
+  "do_toursleave": "Quitter le bureau des visites quand la porte ne marche pas",
+  "do_races": "Parcours, courses ouvertes et classements",
+  "do_leaverace": "Quitter ta course"
 }

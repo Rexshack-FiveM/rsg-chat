@@ -203,5 +203,7 @@
   "do_washwarrant": "Policía: pedir una orden de registro para el lavadero",
   "do_shopleave": "Salir de la tienda de marihuana cuando la puerta no funciona",
   "do_shopwarrant": "Policía: pedir una orden de registro para la tienda de marihuana",
-  "do_toursleave": "Sal de la oficina de los tours cuando la puerta no funcione"
+  "do_toursleave": "Sal de la oficina de los tours cuando la puerta no funcione",
+  "do_races": "Rutas, carreras abiertas y clasificaciones",
+  "do_leaverace": "Dejar la carrera en la que estás"
 }

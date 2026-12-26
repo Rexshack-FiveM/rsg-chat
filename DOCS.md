@@ -165,3 +165,12 @@ The command helper knows `/toursleave` and, for staff, `/helitours` of rsg-helit
 
 ## 1.2.6: armoured van and medicine courier commands
 The command helper knows `/vanrun` of rsg-armouredvan and `/medrun` of rsg-medcourier, both for staff.
+
+## 1.2.7: weapon smuggling command
+The command helper knows `/smuggling` of rsg-smuggling, for staff.
+
+## 1.2.8: puzzle command
+The command helper knows `/puzzle` of rsg-puzzles, for staff.
+
+## 1.2.9: race commands
+The command helper knows `/races` and `/leaverace` of rsg-races, and `/raceadmin` for staff.
