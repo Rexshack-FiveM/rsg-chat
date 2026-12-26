@@ -14,7 +14,7 @@ Press **T** to write, **Enter** to send, **Esc** to close. **Tab** switches the 
 | `/me`, `/do` | What your character does, or what the situation is. Also shown above your head |
 | `/try` | Try something: chance decides whether it works |
 | `/looc` or `/b`, `/ooc` | Out of character: people nearby, everybody |
-| `/j`, `/dep` | Everybody working your job; police and ambulance together |
+| `/j`, `/dep` | Everybody working your job; police, ambulance and fire department together |
 | `/ad` | Advert to everybody, $100 before tax |
 | `/pm [id] [text]`, `/r [text]` | Private message, and answer the last one |
 | `/ignore [id]` | Hide the OOC, adverts and private messages of a player |
@@ -54,6 +54,18 @@ The command helper knows `/gangwarrant` of rsg-gangs.
 
 ## 1.1.8
 The command helper knows `/cctvadmin` of rsg-cctv.
+
+## 1.1.9
+The command helper knows `/kortzheist` of rsg-kortzheist.
+
+## 1.2.0
+The fire department (rsg-firefighter) shares the `dept` channel with police and ambulance, and `/firetest` is in the command suggestions for staff.
+
+## 1.2.1
+The command helper knows `/getaway` of rsg-getaway.
+
+## 1.2.2
+The command helper knows `/paperround` of rsg-newspaper.
 
 ## Support
 - https://buymeacoffee.com/rexshack

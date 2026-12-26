@@ -36,7 +36,7 @@ Config.Channels = {
     { id = 'ad', command = 'ad', name = 'character', style = 'say', ignore = true, price = 100, group = 'ooc', color = '#fde047', cooldown = 120 },
     { id = 'staff', command = 'staff', alias = 'a', to = 'staff', name = 'player', style = 'say', pick = true, dead = true, group = 'staff', color = '#fb923c' },
 }
-Config.Department = { 'police', 'ambulance' } -- jobs that share the 'dept' channel
+Config.Department = { 'police', 'ambulance', 'fire' } -- jobs that share the 'dept' channel
 Config.NoJobChat = { 'unemployed' }           -- jobs without a job channel
 
 -- Commands without a channel (false removes one)

@@ -138,6 +138,18 @@ The command helper knows `/gangwarrant` of rsg-gangs.
 ## 1.1.8
 The command helper knows `/cctvadmin` of rsg-cctv.
 
+## 1.1.9
+The command helper knows `/kortzheist` of rsg-kortzheist.
+
+## 1.2.0
+The fire department (rsg-firefighter) shares the `dept` channel with police and ambulance, and `/firetest` is in the command suggestions for staff.
+
+## 1.2.1
+The command helper knows `/getaway` of rsg-getaway.
+
+## 1.2.2
+The command helper knows `/paperround` of rsg-newspaper.
+
 ## Support
 - https://buymeacoffee.com/rexshack
 - https://rexshack.tebex.store
