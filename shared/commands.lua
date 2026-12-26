@@ -81,6 +81,7 @@ Config.CommandHelp = {
     cartheft = { staff = true, help = 'do_test', 'car', 'place?' },
     getaway = { staff = true, help = 'do_test', { 'option', 'quiet', 'busy', 'hot' }, 'place?' },
     races = { help = 'do_races' },
+    anpr = { help = 'do_anpr' },
     leaverace = { help = 'do_leaverace' },
     raceadmin = { staff = true, help = 'do_test', { 'option', 'start', 'stop', 'clear' }, 'place?' },
     smuggling = { staff = true, help = 'do_test', { 'option', 'pistols', 'smgs', 'rifles', 'buyer' }, 'place?' },
@@ -99,6 +100,7 @@ Config.CommandHelp = {
     stashhouse = { staff = true, help = 'do_test', 'place' },
     storerobbery = { staff = true, help = 'do_test', 'place' },
     streetdealer = { staff = true, help = 'do_test', 'place' },
+    anpradmin = { staff = true, help = 'do_test', { 'option', 'add', 'delete', 'test' }, 'label?' },
     cctvadmin = { staff = true, help = 'do_test', { 'option', 'cam', 'box', 'repair', 'delete' }, 'place?' },
     druglab = { staff = true, help = 'do_test', { 'place', 'grow', 'supplies', 'heat', 'check' } },
     -- without arguments, only here so players do not see them

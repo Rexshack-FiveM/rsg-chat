@@ -205,5 +205,6 @@
   "do_shopwarrant": "Policja: wystąp o nakaz przeszukania sklepu z marihuaną",
   "do_toursleave": "Wyjdź z biura wycieczek, gdy drzwi nie działają",
   "do_races": "Trasy, otwarte wyścigi i najlepsze czasy",
-  "do_leaverace": "Opuść swój wyścig"
+  "do_leaverace": "Opuść swój wyścig",
+  "do_anpr": "Policja: lista numerów i kamery"
 }

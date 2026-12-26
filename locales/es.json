@@ -205,5 +205,6 @@
   "do_shopwarrant": "Policía: pedir una orden de registro para la tienda de marihuana",
   "do_toursleave": "Sal de la oficina de los tours cuando la puerta no funcione",
   "do_races": "Rutas, carreras abiertas y clasificaciones",
-  "do_leaverace": "Dejar la carrera en la que estás"
+  "do_leaverace": "Dejar la carrera en la que estás",
+  "do_anpr": "Policía: lista de matrículas y cámaras"
 }

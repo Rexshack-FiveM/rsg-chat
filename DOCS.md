@@ -174,3 +174,6 @@ The command helper knows `/puzzle` of rsg-puzzles, for staff.
 
 ## 1.2.9: race commands
 The command helper knows `/races` and `/leaverace` of rsg-races, and `/raceadmin` for staff.
+
+## 1.2.10: ANPR commands
+The command helper knows `/anpr` of rsg-anpr, and `/anpradmin` for staff.

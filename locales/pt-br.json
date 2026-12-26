@@ -205,5 +205,6 @@
   "do_shopwarrant": "Polícia: pedir um mandado para revistar a loja de maconha",
   "do_toursleave": "Sair do escritório dos passeios quando a porta não funciona",
   "do_races": "Rotas, corridas abertas e classificações",
-  "do_leaverace": "Sair da corrida em que você está"
+  "do_leaverace": "Sair da corrida em que você está",
+  "do_anpr": "Polícia: lista de placas e câmeras"
 }

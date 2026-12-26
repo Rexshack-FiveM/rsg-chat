@@ -205,5 +205,6 @@
   "do_shopwarrant": "Police: ask for a warrant to search the weed shop",
   "do_toursleave": "Leave the office of the helicopter tours when the door does not work",
   "do_races": "Routes, open races and leaderboards",
-  "do_leaverace": "Leave the race you are in"
+  "do_leaverace": "Leave the race you are in",
+  "do_anpr": "Police: number plate watch list and cameras"
 }

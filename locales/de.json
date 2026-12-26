@@ -205,5 +205,6 @@
   "do_shopwarrant": "Polizei: Durchsuchungsbefehl für den Cannabisladen beantragen",
   "do_toursleave": "Das Büro der Rundflüge verlassen, wenn die Tür nicht funktioniert",
   "do_races": "Strecken, offene Rennen und Bestenlisten",
-  "do_leaverace": "Das laufende Rennen verlassen"
+  "do_leaverace": "Das laufende Rennen verlassen",
+  "do_anpr": "Polizei: Fahndungsliste für Kennzeichen und Kameras"
 }
