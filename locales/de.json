@@ -205,6 +205,8 @@
   "do_shopwarrant": "Polizei: Durchsuchungsbefehl für den Cannabisladen beantragen",
   "do_toursleave": "Das Büro der Rundflüge verlassen, wenn die Tür nicht funktioniert",
   "do_races": "Strecken, offene Rennen und Bestenlisten",
+  "do_carmeet": "Das LS Car Meet: Mitgliedschaft, Stimmen und Rennen, oder der Weg dorthin",
+  "do_meetleave": "Ein Rennen auf der Teststrecke aufgeben oder das Autotreffen zu Fuß verlassen",
   "do_leaverace": "Das laufende Rennen verlassen",
   "do_anpr": "Polizei: Fahndungsliste für Kennzeichen und Kameras"
 }

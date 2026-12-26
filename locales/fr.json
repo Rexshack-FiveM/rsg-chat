@@ -205,6 +205,8 @@
   "do_shopwarrant": "Police : demander un mandat pour fouiller la boutique de cannabis",
   "do_toursleave": "Quitter le bureau des visites quand la porte ne marche pas",
   "do_races": "Parcours, courses ouvertes et classements",
+  "do_carmeet": "Le LS Car Meet : adhésion, votes et courses, ou l'itinéraire",
+  "do_meetleave": "Abandonner une course sur la piste ou quitter la rencontre à pied",
   "do_leaverace": "Quitter ta course",
   "do_anpr": "Police : liste des plaques et caméras"
 }

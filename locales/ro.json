@@ -205,6 +205,8 @@
   "do_shopwarrant": "Poliție: cere un mandat pentru percheziția magazinului de canabis",
   "do_toursleave": "Ieși din biroul tururilor când ușa nu funcționează",
   "do_races": "Trasee, curse deschise și clasamente",
+  "do_carmeet": "LS Car Meet: abonament, voturi și curse, sau drumul până acolo",
+  "do_meetleave": "Renunță la o cursă pe pistă sau pleacă pe jos de la întâlnire",
   "do_leaverace": "Părăsește cursa în care ești",
   "do_anpr": "Poliție: lista de numere și camerele"
 }

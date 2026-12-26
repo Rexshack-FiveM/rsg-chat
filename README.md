@@ -94,3 +94,6 @@ The command helper knows `/races` and `/leaverace` of rsg-races, and `/raceadmin
 
 ## 1.2.10: ANPR commands
 The command helper knows `/anpr` of rsg-anpr, and `/anpradmin` for staff.
+
+## 1.2.11: car meet commands
+The command helper knows `/carmeet` and `/meetleave` of rsg-carmeet, and `/carmeetadmin` for staff.

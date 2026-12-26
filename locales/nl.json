@@ -205,6 +205,8 @@
   "do_shopwarrant": "Politie: een huiszoekingsbevel voor de wietwinkel vragen",
   "do_toursleave": "Verlaat het kantoor van de rondvluchten als de deur niet werkt",
   "do_races": "Routes, open races en ranglijsten",
+  "do_carmeet": "De LS Car Meet: lidmaatschap, stemmen en races, of de weg erheen",
+  "do_meetleave": "Een race op de testbaan opgeven of de car meet te voet verlaten",
   "do_leaverace": "De race verlaten waar je in zit",
   "do_anpr": "Politie: opsporingslijst van kentekens en camera's"
 }
