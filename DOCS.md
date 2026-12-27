@@ -180,3 +180,6 @@ The command helper knows `/anpr` of rsg-anpr, and `/anpradmin` for staff.
 
 ## 1.2.11: car meet commands
 The command helper knows `/carmeet` and `/meetleave` of rsg-carmeet, and `/carmeetadmin` for staff.
+
+## 1.2.12: brightness command
+The command helper knows `/sirenbrightness` of rsg-sirens, for staff.

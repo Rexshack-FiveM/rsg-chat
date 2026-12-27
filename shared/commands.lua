@@ -103,6 +103,7 @@ Config.CommandHelp = {
     stashhouse = { staff = true, help = 'do_test', 'place' },
     storerobbery = { staff = true, help = 'do_test', 'place' },
     streetdealer = { staff = true, help = 'do_test', 'place' },
+    sirenbrightness = { staff = true },
     anpradmin = { staff = true, help = 'do_test', { 'option', 'add', 'delete', 'test' }, 'label?' },
     cctvadmin = { staff = true, help = 'do_test', { 'option', 'cam', 'box', 'repair', 'delete' }, 'place?' },
     druglab = { staff = true, help = 'do_test', { 'place', 'grow', 'supplies', 'heat', 'check' } },

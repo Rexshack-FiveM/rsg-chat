@@ -201,6 +201,7 @@
   "do_traceserial": "警察: 武器の購入者を調べる",
   "do_washleave": "ドアが使えないときに洗車場の事務所から出る",
   "do_washwarrant": "警察: 洗車場を捜索する令状を請求する",
+  "do_sirenbrightness": "警告灯の明るさ",
   "do_shopleave": "ドアが使えないときに大麻ショップから出る",
   "do_shopwarrant": "警察: 大麻ショップを捜索する令状を請求する",
   "do_toursleave": "ドアが使えないときに遊覧ヘリの事務所から出る",
