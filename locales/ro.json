@@ -209,5 +209,9 @@
   "do_carmeet": "LS Car Meet: abonament, voturi și curse, sau drumul până acolo",
   "do_meetleave": "Renunță la o cursă pe pistă sau pleacă pe jos de la întâlnire",
   "do_leaverace": "Părăsește cursa în care ești",
-  "do_anpr": "Poliție: lista de numere și camerele"
+  "do_anpr": "Poliție: lista de numere și camerele",
+  "arg_file": "fișier",
+  "help_file": "Numele unui fișier din rsg-inventory/itemfiles.",
+  "do_exportitems": "Salvează toate obiectele într-un fișier pe server",
+  "do_importitems": "Adaugă obiecte dintr-un fișier de pe server"
 }

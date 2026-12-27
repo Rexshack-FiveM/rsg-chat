@@ -209,5 +209,9 @@
   "do_carmeet": "Das LS Car Meet: Mitgliedschaft, Stimmen und Rennen, oder der Weg dorthin",
   "do_meetleave": "Ein Rennen auf der Teststrecke aufgeben oder das Autotreffen zu Fuß verlassen",
   "do_leaverace": "Das laufende Rennen verlassen",
-  "do_anpr": "Polizei: Fahndungsliste für Kennzeichen und Kameras"
+  "do_anpr": "Polizei: Fahndungsliste für Kennzeichen und Kameras",
+  "arg_file": "Datei",
+  "help_file": "Name einer Datei in rsg-inventory/itemfiles.",
+  "do_exportitems": "Alle Gegenstände in einer Datei auf dem Server speichern",
+  "do_importitems": "Gegenstände aus einer Datei auf dem Server hinzufügen"
 }

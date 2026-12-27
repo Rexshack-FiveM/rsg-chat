@@ -209,5 +209,9 @@
   "do_carmeet": "The LS Car Meet: membership, votes and races, or the way there",
   "do_meetleave": "Give up a race on the test track, or leave the car meet on foot",
   "do_leaverace": "Leave the race you are in",
-  "do_anpr": "Police: number plate watch list and cameras"
+  "do_anpr": "Police: number plate watch list and cameras",
+  "arg_file": "file",
+  "help_file": "Name of a file in rsg-inventory/itemfiles.",
+  "do_exportitems": "Save all item definitions in a file on the server",
+  "do_importitems": "Add items from a file on the server"
 }

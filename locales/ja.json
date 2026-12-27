@@ -209,5 +209,9 @@
   "do_carmeet": "LS カーミート: 会員登録・投票・レース、または道案内",
   "do_meetleave": "テストコースのレースを棄権、または徒歩で会場を出る",
   "do_leaverace": "参加中のレースをやめる",
-  "do_anpr": "警察: ナンバー監視リストとカメラ"
+  "do_anpr": "警察: ナンバー監視リストとカメラ",
+  "arg_file": "ファイル",
+  "help_file": "rsg-inventory/itemfiles 内のファイル名。",
+  "do_exportitems": "全アイテムをサーバー上のファイルに保存",
+  "do_importitems": "サーバー上のファイルからアイテムを追加"
 }

@@ -209,5 +209,9 @@
   "do_carmeet": "De LS Car Meet: lidmaatschap, stemmen en races, of de weg erheen",
   "do_meetleave": "Een race op de testbaan opgeven of de car meet te voet verlaten",
   "do_leaverace": "De race verlaten waar je in zit",
-  "do_anpr": "Politie: opsporingslijst van kentekens en camera's"
+  "do_anpr": "Politie: opsporingslijst van kentekens en camera's",
+  "arg_file": "bestand",
+  "help_file": "Naam van een bestand in rsg-inventory/itemfiles.",
+  "do_exportitems": "Alle voorwerpen opslaan in een bestand op de server",
+  "do_importitems": "Voorwerpen toevoegen uit een bestand op de server"
 }

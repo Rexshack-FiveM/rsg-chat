@@ -32,6 +32,8 @@ Config.CommandHelp = {
     createitem = { 'code', 'weight', 'stack', 'label' },
     itemset = { 'code', 'json' },
     deleteitem = { 'item' },
+    exportitems = { 'file?' },
+    importitems = { 'file', { 'option?', 'preview', 'new', 'all' } },
     -- rsg-character, rsg-admin, rsg-screenshot, rsg-voice, rsg-anticheat, rsg-police, rsg-jobcentre
     pedmenu = { 'player?' },
     tp = { staff = true, 'x', 'y', 'z' },

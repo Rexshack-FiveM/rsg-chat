@@ -209,5 +209,9 @@
   "do_carmeet": "LS Car Meet: członkostwo, głosy i wyścigi albo droga na miejsce",
   "do_meetleave": "Poddaj wyścig na torze testowym albo opuść zlot pieszo",
   "do_leaverace": "Opuść swój wyścig",
-  "do_anpr": "Policja: lista numerów i kamery"
+  "do_anpr": "Policja: lista numerów i kamery",
+  "arg_file": "plik",
+  "help_file": "Nazwa pliku w rsg-inventory/itemfiles.",
+  "do_exportitems": "Zapisz wszystkie przedmioty w pliku na serwerze",
+  "do_importitems": "Dodaj przedmioty z pliku na serwerze"
 }

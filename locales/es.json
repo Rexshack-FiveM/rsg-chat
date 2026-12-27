@@ -209,5 +209,9 @@
   "do_carmeet": "El LS Car Meet: membresía, votos y carreras, o cómo llegar",
   "do_meetleave": "Abandonar una carrera de la pista o salir a pie del encuentro",
   "do_leaverace": "Dejar la carrera en la que estás",
-  "do_anpr": "Policía: lista de matrículas y cámaras"
+  "do_anpr": "Policía: lista de matrículas y cámaras",
+  "arg_file": "archivo",
+  "help_file": "Nombre de un archivo en rsg-inventory/itemfiles.",
+  "do_exportitems": "Guardar todos los objetos en un archivo del servidor",
+  "do_importitems": "Añadir objetos desde un archivo del servidor"
 }
