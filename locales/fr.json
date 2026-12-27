@@ -208,6 +208,7 @@
   "do_races": "Parcours, courses ouvertes et classements",
   "do_carmeet": "Le LS Car Meet : adhésion, votes et courses, ou l'itinéraire",
   "do_meetleave": "Abandonner une course sur la piste ou quitter la rencontre à pied",
+  "do_leavedarts": "Abandonner votre partie de fléchettes",
   "do_leaverace": "Quitter ta course",
   "do_anpr": "Police : liste des plaques et caméras",
   "arg_file": "fichier",

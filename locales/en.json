@@ -208,6 +208,7 @@
   "do_races": "Routes, open races and leaderboards",
   "do_carmeet": "The LS Car Meet: membership, votes and races, or the way there",
   "do_meetleave": "Give up a race on the test track, or leave the car meet on foot",
+  "do_leavedarts": "Give up your game of darts",
   "do_leaverace": "Leave the race you are in",
   "do_anpr": "Police: number plate watch list and cameras",
   "arg_file": "file",

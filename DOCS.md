@@ -186,3 +186,6 @@ The command helper knows `/sirenbrightness` of rsg-sirens, for staff.
 
 ## 1.2.13: item file commands
 The command helper knows `/exportitems` and `/importitems` of rsg-inventory, for staff.
+
+## 1.2.14: darts command
+The command helper knows `/leavedarts` of rsg-darts.

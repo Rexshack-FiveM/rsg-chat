@@ -100,3 +100,6 @@ The command helper knows `/carmeet` and `/meetleave` of rsg-carmeet, and `/carme
 
 ## 1.2.12: brightness command
 The command helper knows `/sirenbrightness` of rsg-sirens, for staff.
+
+## 1.2.14: darts command
+The command helper knows `/leavedarts` of rsg-darts.
