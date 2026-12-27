@@ -215,5 +215,6 @@
   "arg_file": "ファイル",
   "help_file": "rsg-inventory/itemfiles 内のファイル名。",
   "do_exportitems": "全アイテムをサーバー上のファイルに保存",
-  "do_importitems": "サーバー上のファイルからアイテムを追加"
+  "do_importitems": "サーバー上のファイルからアイテムを追加",
+  "do_pvp": "プレイヤー同士の戦闘をオンまたはオフにする"
 }

@@ -106,3 +106,6 @@ The command helper knows `/leavedarts` of rsg-darts.
 
 ## 1.2.15: golf command
 The command helper knows `/leavegolf` of rsg-golf.
+
+## 1.2.16: PVP command
+The command helper knows `/pvp` of rsg-core, for staff.

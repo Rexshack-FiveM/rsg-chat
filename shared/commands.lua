@@ -24,6 +24,7 @@ Config.CommandHelp = {
     kill = { 'player?' },
     notify = { { 'player', 'all' }, { 'option?', 'info', 'success', 'warn', 'error' }, 'text' },
     density = { pick('option?', where), 'percent?' },
+    pvp = { { 'option?', 'on', 'off' } },
     webhooktest = { staff = true, 'channel?' },
     -- rsg-inventory
     giveitem = { 'player', 'item', 'amount?' },

@@ -215,5 +215,6 @@
   "arg_file": "fichier",
   "help_file": "Nom d'un fichier dans rsg-inventory/itemfiles.",
   "do_exportitems": "Enregistrer tous les objets dans un fichier sur le serveur",
-  "do_importitems": "Ajouter des objets depuis un fichier sur le serveur"
+  "do_importitems": "Ajouter des objets depuis un fichier sur le serveur",
+  "do_pvp": "Activer ou désactiver le combat entre joueurs"
 }

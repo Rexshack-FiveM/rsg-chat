@@ -215,5 +215,6 @@
   "arg_file": "fișier",
   "help_file": "Numele unui fișier din rsg-inventory/itemfiles.",
   "do_exportitems": "Salvează toate obiectele într-un fișier pe server",
-  "do_importitems": "Adaugă obiecte dintr-un fișier de pe server"
+  "do_importitems": "Adaugă obiecte dintr-un fișier de pe server",
+  "do_pvp": "Pornește sau oprește lupta între jucători"
 }
