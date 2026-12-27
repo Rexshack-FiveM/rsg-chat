@@ -86,6 +86,7 @@ Config.CommandHelp = {
     anpr = { help = 'do_anpr' },
     leaverace = { help = 'do_leaverace' },
     leavedarts = { help = 'do_leavedarts' },
+    leavegolf = { help = 'do_leavegolf' },
     carmeet = { help = 'do_carmeet' },
     meetleave = { help = 'do_meetleave' },
     carmeetadmin = { staff = true, help = 'do_test', { 'option', 'round', 'race', 'dash', 'stop', 'join', 'points', 'clear' }, 'number?' },

@@ -103,3 +103,6 @@ The command helper knows `/sirenbrightness` of rsg-sirens, for staff.
 
 ## 1.2.14: darts command
 The command helper knows `/leavedarts` of rsg-darts.
+
+## 1.2.15: golf command
+The command helper knows `/leavegolf` of rsg-golf.
