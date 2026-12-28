@@ -216,5 +216,8 @@
   "help_file": "Nome de um arquivo em rsg-inventory/itemfiles.",
   "do_exportitems": "Salvar todos os itens em um arquivo no servidor",
   "do_importitems": "Adicionar itens de um arquivo no servidor",
-  "do_pvp": "Ligar ou desligar o combate entre jogadores"
+  "do_pvp": "Ligar ou desligar o combate entre jogadores",
+  "do_storage": "Seus depósitos e os leilões",
+  "arg_unit": "depósito",
+  "help_unit": "O número de um depósito, como PB-1."
 }

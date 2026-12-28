@@ -195,3 +195,6 @@ The command helper knows `/leavegolf` of rsg-golf.
 
 ## 1.2.16: PVP command
 The command helper knows `/pvp` of rsg-core, for staff.
+
+## 1.2.17: storage commands
+The command helper knows `/storage` of rsg-storage, and `/storageadmin` for staff.

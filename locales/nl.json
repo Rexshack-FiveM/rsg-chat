@@ -216,5 +216,8 @@
   "help_file": "Naam van een bestand in rsg-inventory/itemfiles.",
   "do_exportitems": "Alle voorwerpen opslaan in een bestand op de server",
   "do_importitems": "Voorwerpen toevoegen uit een bestand op de server",
-  "do_pvp": "Vechten tussen spelers aan- of uitzetten"
+  "do_pvp": "Vechten tussen spelers aan- of uitzetten",
+  "do_storage": "Je opslagboxen en de veilingen",
+  "arg_unit": "box",
+  "help_unit": "Het nummer van een opslagbox, zoals PB-1."
 }

@@ -216,5 +216,8 @@
   "help_file": "Nom d'un fichier dans rsg-inventory/itemfiles.",
   "do_exportitems": "Enregistrer tous les objets dans un fichier sur le serveur",
   "do_importitems": "Ajouter des objets depuis un fichier sur le serveur",
-  "do_pvp": "Activer ou désactiver le combat entre joueurs"
+  "do_pvp": "Activer ou désactiver le combat entre joueurs",
+  "do_storage": "Vos box de stockage et les enchères",
+  "arg_unit": "box",
+  "help_unit": "Le numéro d'un box, comme PB-1."
 }

@@ -216,5 +216,8 @@
   "help_file": "Nazwa pliku w rsg-inventory/itemfiles.",
   "do_exportitems": "Zapisz wszystkie przedmioty w pliku na serwerze",
   "do_importitems": "Dodaj przedmioty z pliku na serwerze",
-  "do_pvp": "Włącz lub wyłącz walkę między graczami"
+  "do_pvp": "Włącz lub wyłącz walkę między graczami",
+  "do_storage": "Twoje magazyny i aukcje",
+  "arg_unit": "magazyn",
+  "help_unit": "Numer magazynu, na przykład PB-1."
 }

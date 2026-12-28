@@ -88,6 +88,8 @@ Config.CommandHelp = {
     leaverace = { help = 'do_leaverace' },
     leavedarts = { help = 'do_leavedarts' },
     leavegolf = { help = 'do_leavegolf' },
+    storage = { help = 'do_storage' },
+    storageadmin = { staff = true, help = 'do_test', { 'option', 'due', 'auction', 'end', 'expire', 'release' }, 'unit' },
     carmeet = { help = 'do_carmeet' },
     meetleave = { help = 'do_meetleave' },
     carmeetadmin = { staff = true, help = 'do_test', { 'option', 'round', 'race', 'dash', 'stop', 'join', 'points', 'clear' }, 'number?' },

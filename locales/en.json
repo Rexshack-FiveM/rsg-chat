@@ -216,5 +216,8 @@
   "help_file": "Name of a file in rsg-inventory/itemfiles.",
   "do_exportitems": "Save all item definitions in a file on the server",
   "do_importitems": "Add items from a file on the server",
-  "do_pvp": "Turn fighting between players on or off"
+  "do_pvp": "Turn fighting between players on or off",
+  "do_storage": "Your storage units and the auctions",
+  "arg_unit": "unit",
+  "help_unit": "The number of a storage unit, such as PB-1."
 }

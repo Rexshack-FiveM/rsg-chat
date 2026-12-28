@@ -216,5 +216,8 @@
   "help_file": "rsg-inventory/itemfiles 内のファイル名。",
   "do_exportitems": "全アイテムをサーバー上のファイルに保存",
   "do_importitems": "サーバー上のファイルからアイテムを追加",
-  "do_pvp": "プレイヤー同士の戦闘をオンまたはオフにする"
+  "do_pvp": "プレイヤー同士の戦闘をオンまたはオフにする",
+  "do_storage": "自分の倉庫と競売",
+  "arg_unit": "倉庫",
+  "help_unit": "倉庫の番号（例: PB-1）。"
 }
