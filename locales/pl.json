@@ -210,6 +210,7 @@
   "do_meetleave": "Poddaj wyścig na torze testowym albo opuść zlot pieszo",
   "do_leavedarts": "Poddaj swoją grę w rzutki",
   "do_leavegolf": "Zrezygnuj z rundy golfa",
+  "do_leaverange": "Zakończ strzelanie na strzelnicy lub czekanie na przeciwnika",
   "do_leaverace": "Opuść swój wyścig",
   "do_anpr": "Policja: lista numerów i kamery",
   "arg_file": "plik",

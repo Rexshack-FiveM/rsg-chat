@@ -210,6 +210,7 @@
   "do_meetleave": "Abandonner une course sur la piste ou quitter la rencontre à pied",
   "do_leavedarts": "Abandonner votre partie de fléchettes",
   "do_leavegolf": "Abandonner votre partie de golf",
+  "do_leaverange": "Arrêter de tirer au stand ou d'attendre un adversaire",
   "do_leaverace": "Quitter ta course",
   "do_anpr": "Police : liste des plaques et caméras",
   "arg_file": "fichier",

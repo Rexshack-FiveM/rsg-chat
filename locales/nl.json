@@ -210,6 +210,7 @@
   "do_meetleave": "Een race op de testbaan opgeven of de car meet te voet verlaten",
   "do_leavedarts": "Je potje darts opgeven",
   "do_leavegolf": "Je ronde golf opgeven",
+  "do_leaverange": "Stoppen op de schietbaan, of stoppen met wachten op een tegenstander",
   "do_leaverace": "De race verlaten waar je in zit",
   "do_anpr": "Politie: opsporingslijst van kentekens en camera's",
   "arg_file": "bestand",

@@ -210,6 +210,7 @@
   "do_meetleave": "Ein Rennen auf der Teststrecke aufgeben oder das Autotreffen zu Fuß verlassen",
   "do_leavedarts": "Dein Dartspiel aufgeben",
   "do_leavegolf": "Deine Golfrunde aufgeben",
+  "do_leaverange": "Am Schießstand aufhören oder nicht mehr auf einen Gegner warten",
   "do_leaverace": "Das laufende Rennen verlassen",
   "do_anpr": "Polizei: Fahndungsliste für Kennzeichen und Kameras",
   "arg_file": "Datei",
