@@ -89,6 +89,8 @@ Config.CommandHelp = {
     leavedarts = { help = 'do_leavedarts' },
     leavegolf = { help = 'do_leavegolf' },
     leaverange = { help = 'do_leaverange' },
+    gizmotest = { staff = true, help = 'do_test', 'text?' },
+    gizmotestgroup = { staff = true, help = 'do_test' },
     rangetest = { staff = true, help = 'do_test', { 'option', 'pass', 'reset' } },
     storage = { help = 'do_storage' },
     storageadmin = { staff = true, help = 'do_test', { 'option', 'due', 'auction', 'end', 'expire', 'release' }, 'unit' },
