@@ -220,5 +220,6 @@
   "do_pvp": "Turn fighting between players on or off",
   "do_storage": "Your storage units and the auctions",
   "arg_unit": "unit",
-  "help_unit": "The number of a storage unit, such as PB-1."
+  "help_unit": "The number of a storage unit, such as PB-1.",
+  "do_arcadeleave": "Leave the arcade when the door does not work"
 }

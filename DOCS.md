@@ -204,3 +204,6 @@ The command helper knows `/leaverange` of rsg-range, and `/rangetest` for staff.
 
 ## 1.2.19: gizmo commands
 The command helper knows `/gizmotest` and `/gizmotestgroup` of rsg-gizmo, for staff.
+
+## 1.2.20: arcade commands
+The command helper knows `/arcadeleave` and, for staff, `/arcade` of rsg-arcade.

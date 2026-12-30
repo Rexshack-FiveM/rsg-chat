@@ -220,5 +220,6 @@
   "do_pvp": "Vechten tussen spelers aan- of uitzetten",
   "do_storage": "Je opslagboxen en de veilingen",
   "arg_unit": "box",
-  "help_unit": "Het nummer van een opslagbox, zoals PB-1."
+  "help_unit": "Het nummer van een opslagbox, zoals PB-1.",
+  "do_arcadeleave": "Verlaat de speelhal als de deur niet werkt"
 }

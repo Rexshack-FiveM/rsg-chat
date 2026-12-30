@@ -220,5 +220,6 @@
   "do_pvp": "Activer ou désactiver le combat entre joueurs",
   "do_storage": "Vos box de stockage et les enchères",
   "arg_unit": "box",
-  "help_unit": "Le numéro d'un box, comme PB-1."
+  "help_unit": "Le numéro d'un box, comme PB-1.",
+  "do_arcadeleave": "Quitter la salle d'arcade quand la porte ne marche pas"
 }

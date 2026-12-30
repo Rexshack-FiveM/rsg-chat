@@ -115,3 +115,6 @@ The command helper knows `/storage` of rsg-storage, and `/storageadmin` for staf
 
 ## 1.2.18: shooting range commands
 The command helper knows `/leaverange` of rsg-range, and `/rangetest` for staff.
+
+## 1.2.20: arcade commands
+The command helper knows `/arcadeleave` and, for staff, `/arcade` of rsg-arcade.

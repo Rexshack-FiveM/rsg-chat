@@ -220,5 +220,6 @@
   "do_pvp": "Włącz lub wyłącz walkę między graczami",
   "do_storage": "Twoje magazyny i aukcje",
   "arg_unit": "magazyn",
-  "help_unit": "Numer magazynu, na przykład PB-1."
+  "help_unit": "Numer magazynu, na przykład PB-1.",
+  "do_arcadeleave": "Wyjdź z salonu gier, gdy drzwi nie działają"
 }

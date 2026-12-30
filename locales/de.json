@@ -220,5 +220,6 @@
   "do_pvp": "Kampf zwischen Spielern ein- oder ausschalten",
   "do_storage": "Deine Lagerräume und die Auktionen",
   "arg_unit": "raum",
-  "help_unit": "Die Nummer eines Lagerraums, zum Beispiel PB-1."
+  "help_unit": "Die Nummer eines Lagerraums, zum Beispiel PB-1.",
+  "do_arcadeleave": "Die Spielhalle verlassen, wenn die Tür nicht funktioniert"
 }

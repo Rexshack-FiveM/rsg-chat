@@ -220,5 +220,6 @@
   "do_pvp": "Ligar ou desligar o combate entre jogadores",
   "do_storage": "Seus depósitos e os leilões",
   "arg_unit": "depósito",
-  "help_unit": "O número de um depósito, como PB-1."
+  "help_unit": "O número de um depósito, como PB-1.",
+  "do_arcadeleave": "Sair do fliperama quando a porta não funciona"
 }

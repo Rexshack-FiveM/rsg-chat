@@ -220,5 +220,6 @@
   "do_pvp": "Pornește sau oprește lupta între jucători",
   "do_storage": "Boxele tale și licitațiile",
   "arg_unit": "boxă",
-  "help_unit": "Numărul unei boxe, de exemplu PB-1."
+  "help_unit": "Numărul unei boxe, de exemplu PB-1.",
+  "do_arcadeleave": "Ieși din sala de jocuri când ușa nu funcționează"
 }

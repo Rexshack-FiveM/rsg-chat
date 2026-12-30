@@ -220,5 +220,6 @@
   "do_pvp": "Activar o desactivar el combate entre jugadores",
   "do_storage": "Tus trasteros y las subastas",
   "arg_unit": "trastero",
-  "help_unit": "El número de un trastero, como PB-1."
+  "help_unit": "El número de un trastero, como PB-1.",
+  "do_arcadeleave": "Sal del salón recreativo cuando la puerta no funcione"
 }
