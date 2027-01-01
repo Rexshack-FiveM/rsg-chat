@@ -119,5 +119,8 @@ The command helper knows `/leaverange` of rsg-range, and `/rangetest` for staff.
 ## 1.2.20: arcade commands
 The command helper knows `/arcadeleave` and, for staff, `/arcade` of rsg-arcade.
 
+## 1.2.21: outdoor weed command
+The command helper knows `/outdoorweed` of rsg-outdoorweed, for staff.
+
 ## License
 Copyright (C) 2026 RexShack. Released under the [GNU General Public License v3.0](LICENSE) (GPLv3).

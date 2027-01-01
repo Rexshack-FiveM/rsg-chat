@@ -207,3 +207,6 @@ The command helper knows `/gizmotest` and `/gizmotestgroup` of rsg-gizmo, for st
 
 ## 1.2.20: arcade commands
 The command helper knows `/arcadeleave` and, for staff, `/arcade` of rsg-arcade.
+
+## 1.2.21: outdoor weed command
+The command helper knows `/outdoorweed` of rsg-outdoorweed, for staff.

@@ -119,6 +119,7 @@ Config.CommandHelp = {
     sirenbrightness = { staff = true },
     anpradmin = { staff = true, help = 'do_test', { 'option', 'add', 'delete', 'test' }, 'label?' },
     cctvadmin = { staff = true, help = 'do_test', { 'option', 'cam', 'box', 'repair', 'delete' }, 'place?' },
+    outdoorweed = { staff = true, help = 'do_test', { 'option', 'kit', 'grow', 'dry', 'remove', 'soil' } },
     druglab = { staff = true, help = 'do_test', { 'place', 'grow', 'supplies', 'heat', 'check' } },
     -- without arguments, only here so players do not see them
     acstrikes = { staff = true }, economy = { staff = true }, freezetime = { staff = true }, freezeweather = { staff = true }, blackout = { staff = true },
