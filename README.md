@@ -125,5 +125,11 @@ The command helper knows `/arcadeleave` and, for staff, `/arcade` of rsg-arcade.
 ## 1.2.21: outdoor weed command
 The command helper knows `/outdoorweed` of rsg-outdoorweed, for staff.
 
+## 1.2.23: ATM robbery command
+The command helper knows `/atmrobbery` of rsg-atmrobbery, for staff.
+
+## 1.2.24: bounty hunting command
+The command helper knows `/bountytest` of rsg-bounty, for staff.
+
 ## License
 Copyright (C) 2026 RexShack. Released under the [GNU General Public License v3.0](LICENSE) (GPLv3).
