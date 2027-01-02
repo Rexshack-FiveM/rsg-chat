@@ -150,6 +150,9 @@ The command helper knows `/getaway` of rsg-getaway.
 ## 1.2.2
 The command helper knows `/paperround` of rsg-newspaper.
 
+## 1.2.22: kitchen command
+The command helper knows `/kitchen` of rsg-cooking.
+
 ## Support
 - https://buymeacoffee.com/rexshack
 - https://rexshack.tebex.store
